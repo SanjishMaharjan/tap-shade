@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TapShade</string>
+    <string name="shade_service_desc">Opens the notification shade when you tap your earbuds. It does not read your screen.</string>
+</resources>

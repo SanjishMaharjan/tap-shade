@@ -1,0 +1,7 @@
+<resources>
+    <color name="bg">#0F141A</color><color name="card">#1A212A</color>
+    <color name="ink">#E8EDF3</color><color name="muted">#A0ACB9</color>
+    <color name="accent">#8AB8F8</color><color name="on_accent">#0B2447</color>
+    <color name="selected">#22344D</color><color name="good">#6FD398</color><color name="warn">#F0B266</color>
+    <bool name="light_bars">false</bool>
+</resources>
